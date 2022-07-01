@@ -29,7 +29,7 @@ instance, if you want to see what it looks like to run `hint_words` with `keys` 
 run a command like this, using the <kbd>:</kbd> Neovim command line:
 
 ```vim
-:lua require'hop'.hint_words({ keys = 'abcd'})
+:lua require'hop'.hint_words({ keys = 'abcd' })
 ```
 
 From now on, it is highly recommended that you first test your commands using this UX, as it is much faster to run Lua
