@@ -25,3 +25,4 @@ It is recommended to read the articles in the following order, but not mandatory
 2. [Configure Hop](Configuration): learn how to configure Hop and its `setup` Lua function.
 3. [Craft new Hop commands](Advanced-Hop): build new **Hop** motions by calling the various Lua API functions and
   become the target jump master!
+4. [Extend Hop with extensions](Extensions): learn how to write Hop extension plugins.
