@@ -67,7 +67,7 @@ you could reimplement those motions, right?
 
 Let’s do `f` (put everything on the same line; we break it on multiple lines for readability):
 
-```lua
+```vim
 :lua require'hop'.hint_char1({
   direction = require'hop.hint'.HintDirection.AFTER_CURSOR,
   current_line_only = true
@@ -76,7 +76,7 @@ Let’s do `f` (put everything on the same line; we break it on multiple lines f
 
 And let’s do `F`:
 
-```lua
+```vim
 :lua require'hop'.hint_char1({
   direction = require'hop.hint'.HintDirection.BEFORE_CURSOR,
   current_line_only = true
@@ -91,7 +91,7 @@ previous section, you already know how to reimplement both motions.
 
 For `t`:
 
-```lua
+```vim
 :lua require'hop'.hint_char1({
   direction = require'hop.hint'.HintDirection.AFTER_CURSOR,
   current_line_only = true,
@@ -101,7 +101,7 @@ For `t`:
 
 And `T`:
 
-```lua
+```vim
 :lua require'hop'.hint_char1({
   direction = require'hop.hint'.HintDirection.BEFORE_CURSOR,
   current_line_only = true,
@@ -113,7 +113,7 @@ It’s so simple.
 
 ### It’s `HopWord`, but only for the current line
 
-```lua
+```vim
 :lua require'hop'.hint_word({
   direction = require'hop.hint'.HintDirection.BEFORE_CURSOR,
   current_line_only = true,
@@ -122,7 +122,7 @@ It’s so simple.
 
 ### A `f / F`, but that jumps one character after
 
-```lua
+```vim
 :lua require'hop'.hint_char1({
   direction = require'hop.hint'.HintDirection.AFTER_CURSOR,
   current_line_only = true,
@@ -130,7 +130,7 @@ It’s so simple.
 })
 ```
 
-```lua
+```vim
 :lua require'hop'.hint_char1({
   direction = require'hop.hint'.HintDirection.BEFORE_CURSOR,
   current_line_only = true,
