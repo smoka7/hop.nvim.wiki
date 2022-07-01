@@ -62,8 +62,8 @@ powerful and acute motions. Let’s see a couple of them.
 ### Reimplement `f / F`
 
 The `f` and `F` Neovim motions are very important kind of motions, as they are built-ins allowing to quickly move _on
-the current line_. `f` goes _after_ the cursor, and `F` goes backwards, before the cursor. You might already see how you
-could reimplement those motions, right?
+the current line_. `f` goes _after_ the cursor, and `F` goes backwards, _before_ the cursor. You might already see how
+you could reimplement those motions, right?
 
 Let’s do `f` (put everything on the same line; we break it on multiple lines for readability):
 
