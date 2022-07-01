@@ -24,8 +24,8 @@ between **Hop** commands and the associated Lua function:
 You will need those Lua functions to build more sophisticated motions. All those commands take a single, optional
 argument, called `opts`. That argument is the same as the one passed to `require'hop'.setup`. However, the one passed to
 those functions takes precedence on the one passed to the `setup` function, so it’s the right place to override and
-customize a single call invocation. It allows you test a specific kind of option while calling the function. For
-instance, if you want to see what it looks like to run `hint_word` with `keys` changed to something else, you can still
+customize a single call invocation. It allows you to test a specific kind of option while calling the function. For
+instance, if you want to see what it looks like to run `hint_words` with `keys` changed to something else, you can still
 run a command like this, using the <kbd>:</kbd> Neovim command line:
 
 ```vim
