@@ -12,6 +12,8 @@
 
 Welcome to the hop.nvim wiki!
 
+> The current version of the wiki is written against `Hop v2.0`.
+
 You can use this wiki as a user to learn about Hop’s features, how to use them and how to configure Hop. The main README
 provides a very quick presentation of Hop; this wiki tries to be as exhaustive as possible.
 
