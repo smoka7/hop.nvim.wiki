@@ -38,14 +38,14 @@ As explain in the [Command variations section](#command-variations), some comman
 list of commands here does not include the variation commands (you can deduce what they do by reading the variation
 section). The total list of commands is then much higher than the list presented here. You get the idea.
 
-- `HopAnywhere`
-- `HopChar1`
-- `HopChar2`
-- `HopLine`
-- `HopLineStart`
-- `HopVertical`
-- `HopPattern`
-- `HopWord`
+- [`HopAnywhere`](#hopanywhere)
+- [`HopChar1`](#hopchar1)
+- [`HopChar2`](#hopchar2)
+- [`HopLine`](#hopline)
+- [`HopLineStart`](#hoplinestart)
+- [`HopVertical`](#hopvertical)
+- [`HopPattern`](#hoppattern)
+- [`HopWord`](#hopword)
 
 ### `HopAnywhere`
 
