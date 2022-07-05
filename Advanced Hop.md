@@ -18,6 +18,7 @@ between **Hop** commands and the associated Lua function:
 | `HopChar2`      | `require'hop'.hint_char2()`                 |
 | `HopLine`       | `require'hop'.hint_lines()`                 |
 | `HopLineStart`  | `require'hop'.hint_lines_skip_whitespace()` |
+| `HopVertical`   | `require'hop'.hint_vertical()`              |
 | `HopPattern`    | `require'hop'.hint_patterns()`              |
 | `HopWord`       | `require'hop'.hint_words()`                 |
 

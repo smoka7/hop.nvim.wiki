@@ -43,6 +43,7 @@ section). The total list of commands is then much higher than the list presented
 - `HopChar2`
 - `HopLine`
 - `HopLineStart`
+- `HopVertical`
 - `HopPattern`
 - `HopWord`
 
@@ -97,6 +98,13 @@ Similar to `HopLine`, the only difference is that it will hint the first non-whi
 to the `_` motion).
 
 ![hop_line_start_step1](https://user-images.githubusercontent.com/506592/176885230-be674f72-b32e-45bb-8508-95c766017969.png)
+
+### `HopVertical`
+
+Very similar to `HopLine` and `HopLineStart`, the only difference is that `HopVertical` will try to keep the cursor
+column position as the same as your current cursor.
+
+![hop_vertical_step1](https://user-images.githubusercontent.com/506592/177381096-52c4e328-4370-4f7b-b70d-9d20a1c77443.png)
 
 ### `HopPattern`
 

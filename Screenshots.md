@@ -10,6 +10,8 @@
 
 ![hop_line_start_step1](https://user-images.githubusercontent.com/506592/176885230-be674f72-b32e-45bb-8508-95c766017969.png)
 
+![hop_vertical_step1](https://user-images.githubusercontent.com/506592/177381096-52c4e328-4370-4f7b-b70d-9d20a1c77443.png)
+
 ![hop_pattern_step1](https://user-images.githubusercontent.com/506592/176885239-6d88d344-cb2f-46b9-873d-3a20299528c8.png)
 
 ![hop_pattern_step2](https://user-images.githubusercontent.com/506592/176886243-9196eac5-d380-4f45-8f12-1e155daafb76.png)
