@@ -10,9 +10,11 @@
   <img src="https://user-images.githubusercontent.com/506592/176887058-f9c981f5-c57d-4ecd-96a4-d51e7e5101b2.png"/>
 </p>
 
-Welcome to the hop.nvim wiki!
+<p align="center">
+  <img src="https://img.shields.io/github/v/tag/phaazon/hop.nvim?color=pink&label=release&style=for-the-badge"/>
+</p>
 
-> The current version of the wiki is written against `Hop v2.0`.
+Welcome to the hop.nvim wiki!
 
 You can use this wiki as a user to learn about Hop’s features, how to use them and how to configure Hop. The main README
 provides a very quick presentation of Hop; this wiki tries to be as exhaustive as possible.
