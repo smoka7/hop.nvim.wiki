@@ -104,6 +104,8 @@ to the `_` motion).
 Very similar to `HopLine` and `HopLineStart`, the only difference is that `HopVertical` will try to keep the cursor
 column position as the same as your current cursor.
 
+If a line is shorter than your cursor column position, its end of line will be used as jump target.
+
 ![hop_vertical_step1](https://user-images.githubusercontent.com/506592/177381096-52c4e328-4370-4f7b-b70d-9d20a1c77443.png)
 
 ### `HopPattern`
