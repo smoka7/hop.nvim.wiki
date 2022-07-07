@@ -49,11 +49,32 @@ and tag for patch releases.
 Some examples:
 
 ```lua
-  -- pin Hop to follow the v2 major release
+  -- pin Hop to follow the v2 major release; this will allow all releases of the form v2.*.*
   use {
     'phaazon/hop.nvim',
     branch = 'v2'
   }
+
+  -- pin Hop to follow the v1.3 minor release; this will allow all releases of the form v1.3.*
+  use {
+    'phaazon/hop.nvim',
+    branch = 'v1.3'
+  }
+
+  -- pin Hop to the v1.2.0 patch release; this will only allow v1.2.0
+  use {
+    'phaazon/hop.nvim',
+    tag = 'v1.2.0'
+  }
 ```
+
+## Why pinning?
+
+The **Neovim** plugin ecosystem is flawed by plugins that push to `master` and break the plugins, because Lua APIs are
+too weak to catch all the problems at once (and unit / integration testing of plugins is hard). If you care about the
+stability of your system, you should follow semantic versioning (as you probably do with other languages you use
+anyway). The recommended way to use **Hop** is to pin a major release, or minor release if you do not want to get new
+features. Pinning a patch release is probably never wanted, unless you have found a massive bug in a minor release (and
+then major as well), which forces you to pin a patch release.
 
 [packer]: https://github.com/wbthomason/packer.nvim
