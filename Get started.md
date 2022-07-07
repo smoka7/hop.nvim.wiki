@@ -89,4 +89,8 @@ anyway). The recommended way to use **Hop** is to pin a major release, or minor 
 features. Pinning a patch release is probably never wanted, unless you have found a massive bug in a minor release (and
 then major as well), which forces you to pin a patch release.
 
+## More
+
+I wrote a blog article about that problem within the Neovim community. [You can read it here](https://phaazon.net/blog/neovim-plugins-stability).
+
 [packer]: https://github.com/wbthomason/packer.nvim
