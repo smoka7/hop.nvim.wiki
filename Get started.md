@@ -6,7 +6,10 @@ In order to install **Hop**, you need to decide which plugin manager you want to
 ```lua
   use {
     'phaazon/hop.nvim',
-    branch = 'v2'
+    branch = 'v2',
+    config = function()
+      require'hop'.setup {}
+    end
   }
 ```
 
@@ -52,19 +55,28 @@ Some examples:
   -- pin Hop to follow the v2 major release; this will allow all releases of the form v2.*.*
   use {
     'phaazon/hop.nvim',
-    branch = 'v2'
+    branch = 'v2',
+    config = function()
+      require'hop'.setup {}
+    end
   }
 
   -- pin Hop to follow the v1.3 minor release; this will allow all releases of the form v1.3.*
   use {
     'phaazon/hop.nvim',
-    branch = 'v1.3'
+    branch = 'v1.3',
+    config = function()
+      require'hop'.setup {}
+    end
   }
 
   -- pin Hop to the v1.2.0 patch release; this will only allow v1.2.0
   use {
     'phaazon/hop.nvim',
-    tag = 'v1.2.0'
+    tag = 'v1.2.0',
+    config = function()
+      require'hop'.setup {}
+    end
   }
 ```
 
