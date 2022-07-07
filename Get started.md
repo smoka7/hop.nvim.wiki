@@ -1,0 +1,59 @@
+# Get started
+
+In order to install **Hop**, you need to decide which plugin manager you want to use. In this wiki, we will be using
+[packer].
+
+```lua
+  use {
+    'phaazon/hop.nvim',
+    branch = 'v2'
+  }
+```
+
+## Pinning
+
+**It is highly recommended** that you _pin_ a version of **Hop**. What _pinning_ means is to ensure that **Hop** will
+stay at a given version or a range of versions. That will prevent accidental updates of **Hop** to unstable versions. By
+default, most **Neovim** package managers will default to the `master` or `main` branches of the plugins, which is okay
+if you want to test something, but for a production and solid environment, this is not ideal, because plugin authors
+usually push unstable changes (“nightly”) to those branches.
+
+As a rule of thumb, you should always assume that `master` / `main` are unstable and might break your configuration.
+
+For that reason, **Hop** follows [SemVer](https://semver.org). It is a very simple standard used worldwide by millions
+of developers with many different package managers. Applied to **Neovim** and package managers, **Hop** implements
+semantic versioning as follows:
+
+- Major releases are represented by branches with the following format: `vM`, where `M` is a major version number. For
+  instance, `v1` and `v2` are both valid major releases. `v0` is considered unstable.
+- Minor releases are represented by branches with the following format: `vM.N` where `M` is a major version number
+  and `N` is the minor version number. For instance, `v1.3` and `v2.0` are both valid minor releases.
+- Patch releases are represented by tags with the following format: `vM.N.P`, where `M` is a major version number, `N`
+  is the minor version number and `P` is the patch version number. For instance, `v1.3.1` and `v2.0.0` are both valid
+  patch releases.
+
+When you pin a given version, **Hop** will accept updates for any increment of the version numbers underneath the one
+you pinned. For instance, if you pin a minor release, like `v1.1`, all patch releases of `v1.1` can be installed, so if
+a new one is released, you will get it when updating. If you pin `v2`, you will got all new minor and patch releases.
+If you pin a patch release, since there is nothing else under a patch version, you will “freeze” **Hop** to that
+release. That is slightly different from how some package managers work, where they allow you to provide a _minimum_
+version number and allow updates up to the parent version number, i.e. `^v1.2.3` will allow `v1.2.4` to be installed in
+those systems, such as `^v1.2` which will allow `v1.3`. **That is not the case with systems like `packer`, so be careful
+about that**.
+
+## How to use pinning with `packer`
+
+With [packer], you can pin **Hop** to a major, minor or patch release by using `branch` for major and minor releases,
+and tag for patch releases.
+
+Some examples:
+
+```lua
+  -- pin Hop to follow the v2 major release
+  use {
+    'phaazon/hop.nvim',
+    branch = 'v2'
+  }
+```
+
+[packer]: https://github.com/wbthomason/packer.nvim

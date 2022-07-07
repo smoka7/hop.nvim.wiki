@@ -24,9 +24,10 @@ provides a very quick presentation of Hop; this wiki tries to be as exhaustive a
 
 It is recommended to read the articles in the following order, but not mandatory.
 
-1. [Learn the Hop commands](Commands): list all the Hop Neovim commands. Those commands provide a quick access to the
+1. [Get started](Get-started): first thing first, install the plugin!
+2. [Learn the Hop commands](Commands): list all the Hop Neovim commands. Those commands provide a quick access to the
   most useful features of Hop. You should find what you are looking for there.
-2. [Configure Hop](Configuration): learn how to configure Hop and its `setup` Lua function.
-3. [Craft new Hop commands](Advanced-Hop): build new **Hop** motions by calling the various Lua API functions and
+3. [Configure Hop](Configuration): learn how to configure Hop and its `setup` Lua function.
+4. [Craft new Hop commands](Advanced-Hop): build new **Hop** motions by calling the various Lua API functions and
   become the target jump master!
-4. [Extend Hop with extensions](Extensions): learn how to write Hop extension plugins.
+5. [Extend Hop with extensions](Extensions): learn how to write Hop extension plugins.

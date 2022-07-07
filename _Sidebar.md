@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Get started](Get-started)
+
 [Configure Hop](Configuration)
 
 [Learn the most useful Hop commands](Commands)
