@@ -34,7 +34,7 @@ You will also find combinations, like:
 
 ## Command list
 
-As explain in the [Command variations section](#command-variations), some commands have variations. Because they all do the same thing, the
+As explained in the [Command variations section](#command-variations), some commands have variations. Because they all do the same thing, the
 list of commands here does not include the variation commands (you can deduce what they do by reading the variation
 section). The total list of commands is then much higher than the list presented here. You get the idea.
 
